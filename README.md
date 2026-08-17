@@ -1,2 +1,3 @@
 # ai-project-1763795193-941
-Generated using AI
+
+This repository contains boilerplate code for ai-project-1763795193-941.
